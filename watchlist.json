@@ -1,93 +1,243 @@
 {
-  "_comment": "Shoewatch shopping list. De checker leest deze lijst en gaat per item de opgegeven webshops af. maat_eu = gewenste maten; alleen_in_promo = enkel melden bij korting; sizing = pasvormnotitie.",
-  "maat_eu": [47, 48],
-  "items": [
+  "_comment": "Shoewatch / kleding-watch. De checker loopt per item de shops af, filtert op maat, en meldt een hit. Regel: kwaliteitsvol merk + goede promo + jouw maat. alleen_in_promo=true -> enkel melden bij korting. Sommige topmerken gaan zelden in sale (zie notitie); die mag je op false zetten voor melden-altijd.",
+  "categories": [
     {
-      "id": "sebago-docksides-portland",
-      "merk": "Sebago",
-      "model": "Docksides Portland (Crazy Horse / Waxed / Martellato)",
-      "materiaal": "leer",
-      "kleuren": ["blue navy", "dark brown"],
+      "categorie": "bootschoenen",
       "maat_eu": [47, 48],
-      "alleen_in_promo": true,
-      "sizing": "leer valt groot — halve maat kleiner bestellen",
-      "prijsreferentie_eur": 170,
-      "tier": "basis (op verzoek toegevoegd)",
-      "shops": [
-        "https://www.sebago.com/en-row/collections/mens-docksides",
-        "https://www.decathlon.be/nl/brands/sebago",
-        "https://www.zalando.be/herenschoenen/sebago/",
-        "https://www.spartoo.be/",
-        "https://www.omoda.be/nl/heren/schoenen/sebago/"
+      "sizing": "leer valt vaak groot -> halve maat kleiner; Paraboot zelfs tot een hele maat",
+      "items": [
+        {
+          "merk": "Sebago",
+          "model": "Docksides Portland (Crazy Horse / Waxed / Martellato)",
+          "materiaal": "leer",
+          "kleuren": ["blue navy", "dark brown"],
+          "alleen_in_promo": true,
+          "prijsreferentie_eur": 170,
+          "tier": "basis (op verzoek)",
+          "shops": ["https://www.sebago.com/en-row/collections/mens-docksides", "https://www.decathlon.be/nl/brands/sebago", "https://www.zalando.be/herenschoenen/sebago/", "https://www.spartoo.be/", "https://www.omoda.be/nl/heren/schoenen/sebago/"]
+        },
+        {
+          "merk": "Paraboot",
+          "model": "Barth / Barth Marine",
+          "materiaal": "leer (lisse) of suède",
+          "kleuren": ["marine/navy", "marron/bruin"],
+          "alleen_in_promo": true,
+          "prijsreferentie_eur": 240,
+          "tier": "premium — hand-genaaid Blake, leren voering, made in Spain/France",
+          "notitie": "gaat zelden in sale",
+          "shops": ["https://www.zalando.be/herenschoenen/paraboot/", "https://www.spartoo.be/", "https://nl.sarenza.be/", "https://www.careofcarl.be/", "https://fransboone.com/"]
+        },
+        {
+          "merk": "Sebago",
+          "model": "Portland Artisan (Adirondak / Texas / Momoth)",
+          "materiaal": "volnerf leer",
+          "kleuren": ["navy", "bruin"],
+          "alleen_in_promo": true,
+          "prijsreferentie_eur": 230,
+          "tier": "premium Sebago-lijn",
+          "shops": ["https://www.breuninger.com/be/nl/", "https://www.zalando.be/herenschoenen/sebago/"]
+        },
+        {
+          "merk": "Floris van Bommel",
+          "model": "boat shoe",
+          "materiaal": "leer (pull-up), kalfsleren voering",
+          "kleuren": ["navy", "cognac/bruin"],
+          "alleen_in_promo": true,
+          "prijsreferentie_eur": 250,
+          "tier": "premium — komt geregeld in sale",
+          "shops": ["https://www.zalando.be/herenschoenen/floris-van-bommel/", "https://florisvanbommel.com/"]
+        },
+        {
+          "merk": "Sperry",
+          "model": "Gold Cup Authentic Original",
+          "materiaal": "leer",
+          "kleuren": ["navy", "bruin"],
+          "alleen_in_promo": true,
+          "prijsreferentie_eur": 180,
+          "tier": "premium Sperry-lijn (ASV-zool)",
+          "shops": ["https://www.zalando.be/herenschoenen/sperry-top-sider/"]
+        }
       ]
     },
     {
-      "id": "paraboot-barth",
-      "merk": "Paraboot",
-      "model": "Barth / Barth Marine",
-      "materiaal": "leer (lisse) en suède",
-      "kleuren": ["marine/navy", "marron/bruin"],
-      "maat_eu": [47, 48],
-      "alleen_in_promo": false,
-      "sizing": "valt groot — halve tot hele maat kleiner bestellen",
-      "prijsreferentie_eur": 240,
-      "tier": "premium — hand-genaaid Blake, leren voering, made in Spain/France",
-      "shops": [
-        "https://www.zalando.be/herenschoenen/paraboot/",
-        "https://www.spartoo.be/",
-        "https://nl.sarenza.be/",
-        "https://www.careofcarl.be/",
-        "https://fransboone.com/"
+      "categorie": "corduroy-broeken",
+      "maat": {"waist": 34, "inseam": 32, "it_equiv": 50},
+      "sizing": "Italiaanse merken: vaak IT-maat, soms nog in te korten",
+      "items": [
+        {
+          "merk": "Incotex (Slowear)",
+          "model": "corduroy broek / Royal Batavia",
+          "materiaal": "katoen corduroy",
+          "kleuren": ["navy", "bruin", "grijs"],
+          "alleen_in_promo": true,
+          "prijsreferentie_eur": 310,
+          "tier": "top-tier Italiaans",
+          "notitie": "zelden diep in sale",
+          "shops": ["https://www.zalando.be/herenkleding-broeken/slowear/", "https://oger.nl/", "https://fransboone.com/"]
+        },
+        {
+          "merk": "PT Torino",
+          "model": "Cordchino Master Fit",
+          "materiaal": "katoen corduroy stretch",
+          "kleuren": ["navy", "bruin", "groen"],
+          "alleen_in_promo": true,
+          "prijsreferentie_eur": 295,
+          "tier": "premium — gaat vaak -40% in sale (Breuninger)",
+          "shops": ["https://www.breuninger.com/be/merken/pt-torino/kleding-broeken/", "https://www.zalando.be/herenkleding-broeken/pt-torino/"]
+        },
+        {
+          "merk": "Berwich",
+          "model": "Vulcano corduroy",
+          "materiaal": "katoen corduroy",
+          "kleuren": ["zand", "navy", "bruin"],
+          "alleen_in_promo": true,
+          "prijsreferentie_eur": 299,
+          "tier": "premium Italiaans (Napels)",
+          "shops": ["https://www.zalando.be/", "https://fransboone.com/"]
+        },
+        {
+          "merk": "Suitsupply",
+          "model": "Winter corduroy (Pontoglio, Italië)",
+          "materiaal": "puur katoen corduroy",
+          "kleuren": ["navy", "bruin"],
+          "alleen_in_promo": false,
+          "prijsreferentie_eur": 129,
+          "tier": "toegankelijke kwaliteit — al scherp geprijsd",
+          "shops": ["https://suitsupply.com/nl-be/"]
+        }
       ]
     },
     {
-      "id": "sebago-portland-artisan",
-      "merk": "Sebago",
-      "model": "Portland Artisan (Adirondak / Texas / Momoth)",
-      "materiaal": "volnerf leer",
-      "kleuren": ["navy", "bruin"],
-      "maat_eu": [47, 48],
-      "alleen_in_promo": true,
-      "sizing": "leer valt groot — halve maat kleiner",
-      "prijsreferentie_eur": 230,
-      "tier": "premium Sebago-lijn (stap boven gewone Docksides)",
-      "shops": [
-        "https://www.breuninger.com/be/nl/",
-        "https://www.zalando.be/herenschoenen/sebago/",
-        "https://www.decathlon.be/nl/brands/sebago"
+      "categorie": "heavyweight-tshirts",
+      "maat": "L",
+      "sizing": "zware katoen jersey (220 g/m² en zwaarder); let op boxy vs regular fit",
+      "items": [
+        {
+          "merk": "ASKET",
+          "model": "The Heavyweight Tee",
+          "materiaal": "zware katoen/lyocell-pima",
+          "kleuren": ["navy", "wit", "ecru", "zwart"],
+          "alleen_in_promo": false,
+          "prijsreferentie_eur": 65,
+          "tier": "premium — vaste prijs, enkel 'archive sale'",
+          "shops": ["https://www.asket.com/"]
+        },
+        {
+          "merk": "Merz b. Schwanen",
+          "model": "loopwheeled heavyweight tee (215/346)",
+          "materiaal": "loopwheeled organic katoen",
+          "kleuren": ["navy", "wit", "ecru"],
+          "alleen_in_promo": true,
+          "prijsreferentie_eur": 70,
+          "tier": "premium Duits — loopwheel",
+          "shops": ["https://www.zalando.be/", "https://fransboone.com/"]
+        },
+        {
+          "merk": "Colorful Standard",
+          "model": "Classic Organic / Oversized Tee",
+          "materiaal": "zware organische katoen",
+          "kleuren": ["navy", "veel kleuren"],
+          "alleen_in_promo": true,
+          "prijsreferentie_eur": 40,
+          "tier": "kwaliteit-prijs top — vaak in sale",
+          "shops": ["https://www.zalando.be/", "https://www.breuninger.com/be/nl/"]
+        },
+        {
+          "merk": "Armor-Lux",
+          "model": "Héritage heavyweight tee",
+          "materiaal": "dikke katoen, boxy",
+          "kleuren": ["navy", "Breton streep", "ecru"],
+          "alleen_in_promo": true,
+          "prijsreferentie_eur": 55,
+          "tier": "premium Frans (Bretagne)",
+          "shops": ["https://www.zalando.be/", "https://fransboone.com/"]
+        },
+        {
+          "merk": "CDLP",
+          "model": "Mobilivé / heavyweight tee",
+          "materiaal": "lyocell/katoen",
+          "kleuren": ["navy", "wit", "zwart"],
+          "alleen_in_promo": true,
+          "prijsreferentie_eur": 60,
+          "tier": "premium Zweeds",
+          "shops": ["https://www.zalando.be/", "https://cdlp.com/"]
+        }
+      ],
+      "open_vraag": "Welk merk bedoel je met 'Moon' heavyweight tee? Kon ik niet eenduidig terugvinden — geef me de naam/link en ik zet hem erbij."
+    },
+    {
+      "categorie": "jas-car-coat-boggi-stijl",
+      "maat": "L / IT 52",
+      "stijl": "navy, gladde matte technische stof, hemdkraag, verdekte rits/drukknopen, lengte net onder de heup (fietst vaak)",
+      "items": [
+        {
+          "merk": "Boggi Milano",
+          "model": "B Tech car coat / 'CAR' halflange jas",
+          "materiaal": "waterafstotende technische stof",
+          "kleuren": ["navy"],
+          "alleen_in_promo": true,
+          "prijsreferentie_eur": 400,
+          "tier": "de referentie zelf — 'CAR' stond recent -30% op Zalando (~€279)",
+          "shops": ["https://www.zalando.be/mantels/boggi/", "https://www.boggi.com/"]
+        },
+        {
+          "merk": "Aspesi",
+          "model": "technische car coat / Thermore",
+          "materiaal": "matte technische stof",
+          "kleuren": ["navy"],
+          "alleen_in_promo": true,
+          "prijsreferentie_eur": 600,
+          "tier": "premium Italiaans — matte-tech icoon",
+          "notitie": "zelden diep in sale",
+          "shops": ["https://www.zalando.be/", "https://www.careofcarl.be/"]
+        },
+        {
+          "merk": "Herno",
+          "model": "car coat / Laminar",
+          "materiaal": "waterafstotende technische stof",
+          "kleuren": ["navy"],
+          "alleen_in_promo": true,
+          "prijsreferentie_eur": 625,
+          "tier": "premium Italiaans — toonaangevend in outerwear",
+          "shops": ["https://www.careofcarl.be/", "https://www.zalando.be/"]
+        },
+        {
+          "merk": "Trussardi",
+          "model": "technical matte fabric car coat",
+          "materiaal": "waterafstotende matte technische stof",
+          "kleuren": ["navy"],
+          "alleen_in_promo": true,
+          "prijsreferentie_eur": 460,
+          "tier": "mid-premium — precies de matte-tech look",
+          "shops": ["https://www.zalando.be/"]
+        }
       ]
     },
     {
-      "id": "floris-van-bommel-boat",
-      "merk": "Floris van Bommel",
-      "model": "boat shoe",
-      "materiaal": "leer (pull-up), kalfsleren voering",
-      "kleuren": ["navy", "cognac/bruin"],
-      "maat_eu": [47, 48],
-      "alleen_in_promo": true,
-      "sizing": "normaal; H-wijdte beschikbaar voor brede voet",
-      "prijsreferentie_eur": 250,
-      "tier": "premium — Nederlands, komt geregeld in sale",
-      "shops": [
-        "https://www.zalando.be/herenschoenen/floris-van-bommel/",
-        "https://florisvanbommel.com/"
-      ]
-    },
-    {
-      "id": "sperry-gold-cup",
-      "merk": "Sperry",
-      "model": "Gold Cup Authentic Original",
-      "materiaal": "leer",
-      "kleuren": ["navy", "bruin"],
-      "maat_eu": [47, 48],
-      "alleen_in_promo": true,
-      "sizing": "normaal",
-      "prijsreferentie_eur": 180,
-      "tier": "premium Sperry-lijn (ASV-zool)",
-      "shops": [
-        "https://www.zalando.be/herenschoenen/sperry-top-sider/",
-        "https://www.amazon.com.be/"
-      ]
+      "categorie": "kousen",
+      "maat": "43-46",
+      "doel": "betaalbaar + kwaliteit (alternatieven naast Uniqlo)",
+      "items": [
+        {
+          "merk": "Falke",
+          "model": "Family / Dynamic / Airport",
+          "materiaal": "katoenmix",
+          "alleen_in_promo": true,
+          "prijsreferentie_eur": 12,
+          "tier": "premiumkwaliteit — in sale rond €9-12 (Zalando -40%)",
+          "shops": ["https://www.zalando.be/kousen/falke/", "https://www.breuninger.com/be/nl/"]
+        },
+        {
+          "merk": "CDLP",
+          "model": "everyday socks",
+          "materiaal": "katoen/lyocell",
+          "alleen_in_promo": true,
+          "prijsreferentie_eur": 20,
+          "tier": "premium everyday",
+          "shops": ["https://www.zalando.be/", "https://cdlp.com/"]
+        }
+      ],
+      "notitie": "Niet-watch pistes zonder promo nodig: Uniqlo (~€4,90/paar) en Muji als vaste betaalbare basis; COS/Arket voor iets nettere katoen."
     }
   ]
 }
