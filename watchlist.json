@@ -1,0 +1,93 @@
+{
+  "_comment": "Shoewatch shopping list. De checker leest deze lijst en gaat per item de opgegeven webshops af. maat_eu = gewenste maten; alleen_in_promo = enkel melden bij korting; sizing = pasvormnotitie.",
+  "maat_eu": [47, 48],
+  "items": [
+    {
+      "id": "sebago-docksides-portland",
+      "merk": "Sebago",
+      "model": "Docksides Portland (Crazy Horse / Waxed / Martellato)",
+      "materiaal": "leer",
+      "kleuren": ["blue navy", "dark brown"],
+      "maat_eu": [47, 48],
+      "alleen_in_promo": true,
+      "sizing": "leer valt groot — halve maat kleiner bestellen",
+      "prijsreferentie_eur": 170,
+      "tier": "basis (op verzoek toegevoegd)",
+      "shops": [
+        "https://www.sebago.com/en-row/collections/mens-docksides",
+        "https://www.decathlon.be/nl/brands/sebago",
+        "https://www.zalando.be/herenschoenen/sebago/",
+        "https://www.spartoo.be/",
+        "https://www.omoda.be/nl/heren/schoenen/sebago/"
+      ]
+    },
+    {
+      "id": "paraboot-barth",
+      "merk": "Paraboot",
+      "model": "Barth / Barth Marine",
+      "materiaal": "leer (lisse) en suède",
+      "kleuren": ["marine/navy", "marron/bruin"],
+      "maat_eu": [47, 48],
+      "alleen_in_promo": false,
+      "sizing": "valt groot — halve tot hele maat kleiner bestellen",
+      "prijsreferentie_eur": 240,
+      "tier": "premium — hand-genaaid Blake, leren voering, made in Spain/France",
+      "shops": [
+        "https://www.zalando.be/herenschoenen/paraboot/",
+        "https://www.spartoo.be/",
+        "https://nl.sarenza.be/",
+        "https://www.careofcarl.be/",
+        "https://fransboone.com/"
+      ]
+    },
+    {
+      "id": "sebago-portland-artisan",
+      "merk": "Sebago",
+      "model": "Portland Artisan (Adirondak / Texas / Momoth)",
+      "materiaal": "volnerf leer",
+      "kleuren": ["navy", "bruin"],
+      "maat_eu": [47, 48],
+      "alleen_in_promo": true,
+      "sizing": "leer valt groot — halve maat kleiner",
+      "prijsreferentie_eur": 230,
+      "tier": "premium Sebago-lijn (stap boven gewone Docksides)",
+      "shops": [
+        "https://www.breuninger.com/be/nl/",
+        "https://www.zalando.be/herenschoenen/sebago/",
+        "https://www.decathlon.be/nl/brands/sebago"
+      ]
+    },
+    {
+      "id": "floris-van-bommel-boat",
+      "merk": "Floris van Bommel",
+      "model": "boat shoe",
+      "materiaal": "leer (pull-up), kalfsleren voering",
+      "kleuren": ["navy", "cognac/bruin"],
+      "maat_eu": [47, 48],
+      "alleen_in_promo": true,
+      "sizing": "normaal; H-wijdte beschikbaar voor brede voet",
+      "prijsreferentie_eur": 250,
+      "tier": "premium — Nederlands, komt geregeld in sale",
+      "shops": [
+        "https://www.zalando.be/herenschoenen/floris-van-bommel/",
+        "https://florisvanbommel.com/"
+      ]
+    },
+    {
+      "id": "sperry-gold-cup",
+      "merk": "Sperry",
+      "model": "Gold Cup Authentic Original",
+      "materiaal": "leer",
+      "kleuren": ["navy", "bruin"],
+      "maat_eu": [47, 48],
+      "alleen_in_promo": true,
+      "sizing": "normaal",
+      "prijsreferentie_eur": 180,
+      "tier": "premium Sperry-lijn (ASV-zool)",
+      "shops": [
+        "https://www.zalando.be/herenschoenen/sperry-top-sider/",
+        "https://www.amazon.com.be/"
+      ]
+    }
+  ]
+}
