@@ -113,6 +113,16 @@
       "sizing": "zware katoen jersey (220 g/m² en zwaarder); let op boxy vs regular fit",
       "items": [
         {
+          "merk": "No Label",
+          "model": "Moon Heavyweight T-shirt",
+          "materiaal": "zware katoen",
+          "kleuren": ["wit", "navy", "zwart"],
+          "alleen_in_promo": false,
+          "prijsreferentie_eur": 44,
+          "tier": "favoriet — transparante prijs (€44 vs ±€69 markt), zelden/geen sale",
+          "shops": ["https://nolabel.com/"]
+        },
+        {
           "merk": "ASKET",
           "model": "The Heavyweight Tee",
           "materiaal": "zware katoen/lyocell-pima",
@@ -162,8 +172,7 @@
           "tier": "premium Zweeds",
           "shops": ["https://www.zalando.be/", "https://cdlp.com/"]
         }
-      ],
-      "open_vraag": "Welk merk bedoel je met 'Moon' heavyweight tee? Kon ik niet eenduidig terugvinden — geef me de naam/link en ik zet hem erbij."
+      ]
     },
     {
       "categorie": "jas-car-coat-boggi-stijl",
