@@ -223,6 +223,83 @@
       ]
     },
     {
+      "categorie": "truien-wol",
+      "maat_tokens": ["L", "XL", 52, 54],
+      "sizing": "navy girocollo raglan costa inglese (Engelse rib), zuivere scheerwol/merino — GEEN katoen; FDL valt slank, bij twijfel 54",
+      "items": [
+        {
+          "merk": "Filippo De Laurentiis",
+          "model": "girocollo raglan costa inglese english rib",
+          "materiaal": "scheerwol/merino (let op: niet de katoenen versie)",
+          "kleuren": ["navy", "blu"],
+          "alleen_in_promo": true,
+          "prijsreferentie_eur": 210,
+          "tier": "toppick — Abruzzees breihuis, vaak in sale (idealmoda tot -50%)",
+          "shops": ["https://filippodelaurentiis.it/", "https://www.idealmoda.it/", "https://fransboone.com/"]
+        },
+        {
+          "merk": "Gran Sasso",
+          "model": "girocollo raglan costa inglese 8528",
+          "materiaal": "merinowol",
+          "kleuren": ["navy", "blu"],
+          "alleen_in_promo": true,
+          "prijsreferentie_eur": 200,
+          "tier": "verfijnde afwerking (sinds 1952)",
+          "shops": ["https://www.gransasso.it/", "https://www.careofcarl.be/"]
+        },
+        {
+          "merk": "Inis Meáin",
+          "model": "cashmere boatbuilder raglan",
+          "materiaal": "merino-kasjmier",
+          "kleuren": ["navy fleck", "navy"],
+          "alleen_in_promo": true,
+          "prijsreferentie_eur": 300,
+          "tier": "Iers — authentiek geribd raglan, levert EU zonder invoerrechten",
+          "shops": ["https://inismeain.ie/"]
+        },
+        {
+          "merk": "John Smedley",
+          "model": "english rib raglan merino crewneck",
+          "materiaal": "merinowol",
+          "kleuren": ["navy"],
+          "alleen_in_promo": true,
+          "prijsreferentie_eur": 200,
+          "tier": "Engels icoon fijne brei",
+          "shops": ["https://www.johnsmedley.com/", "https://www.careofcarl.be/"]
+        },
+        {
+          "merk": "William Lockie",
+          "model": "lambswool crewneck raglan navy",
+          "materiaal": "lamswol",
+          "kleuren": ["navy"],
+          "alleen_in_promo": true,
+          "prijsreferentie_eur": 190,
+          "tier": "Schots — dicht bij de originele Engelse-trui-vraag",
+          "shops": ["https://www.careofcarl.be/", "https://www.williamlockie.com/"]
+        },
+        {
+          "merk": "Jamieson's of Shetland",
+          "model": "fair isle crewneck wol motief",
+          "materiaal": "Shetland-wol",
+          "kleuren": ["navy", "motief"],
+          "alleen_in_promo": true,
+          "prijsreferentie_eur": 160,
+          "tier": "Shetland — Fair Isle motief",
+          "shops": ["https://www.jamiesonsofshetland.co.uk/"]
+        },
+        {
+          "merk": "Seven Gauge",
+          "model": "english rib merino crewneck",
+          "materiaal": "merinowol",
+          "kleuren": ["navy"],
+          "alleen_in_promo": true,
+          "prijsreferentie_eur": 150,
+          "tier": "klein merk, specs kloppen (finesse 7)",
+          "shops": ["https://www.seven-gauge.com/"]
+        }
+      ]
+    },
+    {
       "categorie": "merken",
       "maat_tokens": [47, 48, "L", 52, 34, "XL"],
       "doel": "volg de hele sale van kwaliteitsmerken met eigen (Shopify) shop — elk koopje in mijn maat, gesorteerd op grootste korting",

@@ -47,6 +47,8 @@ GATES = {
         ["broek", "trouser", "pant", "pantalon", "chino", "jean"],
     ],
     "heavyweight-tshirts": [["tee", "t-shirt", "tshirt"]],
+    "truien-wol": [["sweater", "trui", "maglia", "girocollo", "crewneck", "knit", "pullover",
+                     "jumper", "rib", "boatbuilder", "lambswool", "maglione"]],
     "jas-car-coat-boggi-stijl": [["coat", "jas", "mantel", "parka", "jacket", "overcoat", " car"]],
     "kousen": [["sock", "sok", "kous"]],
 }
