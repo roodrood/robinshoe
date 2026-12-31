@@ -155,11 +155,50 @@ def scan_shopify_item(products: list, item: dict, size_tokens: list[str], gate_g
             "in_promo": on_sale_any,
             "prijs": price,
             "vanaf_prijs": cmp_at,
+            "korting_pct": _pct(price, cmp_at) if on_sale_any else 0,
             "maat_beschikbaar": sorted(set(sizes_avail)),
             "kleur_match": kleur_ok,
             "bron": "shopify",
         })
     return hits
+
+
+def _pct(price, cmp_at) -> int:
+    if price and cmp_at and cmp_at > price:
+        return round((cmp_at - price) / cmp_at * 100)
+    return 0
+
+
+def scan_shop_sale(products: list, item: dict, size_tokens: list[str]) -> list[dict]:
+    """Merk-sale: ALLE producten van een merkshop die in promo staan (los van model).
+    Voor 'volg het hele merk en toon elke koopje in mijn maat'."""
+    out = []
+    for p in products:
+        best = None
+        sizes = []
+        for v in p.get("variants", []) or []:
+            if not v.get("available"):
+                continue
+            sale, vp, vc = variant_on_sale(v, p)
+            if variant_has_size(v, size_tokens):
+                sizes.append(str(v.get("title", "")).strip())
+            if sale and (best is None or (vp is not None and vp < best[0])):
+                best = (vp, vc)
+        if best:
+            price, cmp_at = best
+            out.append({
+                "merk": item.get("merk", ""),
+                "product": p.get("title", ""),
+                "handle": p.get("handle", ""),
+                "in_promo": True,
+                "prijs": price,
+                "vanaf_prijs": cmp_at,
+                "korting_pct": _pct(price, cmp_at),
+                "maat_beschikbaar": sorted(set(sizes)),
+                "kleur_match": True,
+                "bron": "shopify",
+            })
+    return out
 
 
 def manual_check_url(shop_url: str, item: dict) -> str:

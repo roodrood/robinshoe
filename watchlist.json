@@ -223,6 +223,21 @@
       ]
     },
     {
+      "categorie": "merken",
+      "maat_tokens": [47, 48, "L", 52, 34, "XL"],
+      "doel": "volg de hele sale van kwaliteitsmerken met eigen (Shopify) shop — elk koopje in mijn maat, gesorteerd op grootste korting",
+      "items": [
+        {
+          "merk": "Velasca",
+          "model": "",
+          "alleen_in_promo": true,
+          "tier": "Milanees DTC — handgemaakt Made in Italy, middle-man eruit",
+          "shops": ["https://eu.velasca.com/"]
+        }
+      ],
+      "notitie": "Stuur je volledige merkenlijst (o.a. De Santis + Italiaanse/Engelse merken) door; ik voeg elke merkshop toe die een eigen Shopify-shop heeft zodat de scan hem leest."
+    },
+    {
       "categorie": "kousen",
       "maat": "43-46",
       "doel": "betaalbaar + kwaliteit (alternatieven naast Uniqlo)",

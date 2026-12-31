@@ -55,6 +55,8 @@ GATES = {
 def size_tokens_for(cat: dict) -> list[str]:
     """Leid doelmaat-tokens af uit de categorie, best-effort per type."""
     toks: list[str] = []
+    if cat.get("maat_tokens"):
+        return [str(x) for x in cat["maat_tokens"]]
     if "maat_eu" in cat:
         toks += [str(x) for x in cat["maat_eu"]]
     maat = cat.get("maat")
@@ -104,7 +106,11 @@ def run():
                     entry["manueel"].append(shop_url)
                     continue
                 seen = set()
-                for hit in shops.scan_shopify_item(products, item, size_tokens, gate_groups):
+                if cat["categorie"] == "merken":
+                    found = shops.scan_shop_sale(products, item, size_tokens)
+                else:
+                    found = shops.scan_shopify_item(products, item, size_tokens, gate_groups)
+                for hit in found:
                     key = f"{base}|{hit['handle']}"
                     snapshot[key] = {"prijs": hit["prijs"], "vanaf": hit["vanaf_prijs"]}
                     hit["shop"] = base
@@ -121,6 +127,10 @@ def run():
                     # alleen tonen als promo, of (bij melden-altijd) sowieso
                     if hit["in_promo"] or not entry["alleen_in_promo"]:
                         entry["promo_hits"].append(hit)
+            # sorteer op grootste korting eerst; merk-sale cappen
+            entry["promo_hits"].sort(key=lambda h: h.get("korting_pct", 0), reverse=True)
+            if cat["categorie"] == "merken":
+                entry["promo_hits"] = entry["promo_hits"][:15]
             results.append(entry)
 
     SNAPSHOT.parent.mkdir(exist_ok=True)
@@ -133,7 +143,8 @@ def run():
     for e in deals:
         for h in e["promo_hits"]:
             tag = "PROMO" if h["in_promo"] else "info"
-            print(f"  [{tag}] {e['merk']} — {h['product']} — "
+            korting = f" -{h['korting_pct']}%" if h.get("korting_pct") else ""
+            print(f"  [{tag}{korting}] {e['merk']} — {h['product']} — "
                   f"{h['prijs']}{' (was '+str(h['vanaf_prijs'])+')' if h['in_promo'] else ''} "
                   f"maat:{','.join(h['maat_beschikbaar']) or '?'}  {h['url']}")
     return results
@@ -149,7 +160,8 @@ def write_report(results, watchlist):
             continue
         hit_html = ""
         for h in e["promo_hits"]:
-            badge = ('<span style="background:#aacdc8;color:#1d3b36;padding:2px 7px;border-radius:999px;font-size:.7rem;font-weight:600">PROMO</span>'
+            lbl = f"-{h['korting_pct']}%" if h.get("korting_pct") else "PROMO"
+            badge = (f'<span style="background:#aacdc8;color:#1d3b36;padding:2px 7px;border-radius:999px;font-size:.7rem;font-weight:700">{lbl}</span>'
                      if h["in_promo"] else
                      '<span style="background:#f0f0f0;color:#555;padding:2px 7px;border-radius:999px;font-size:.7rem">info</span>')
             prijs = f"€{h['prijs']:.0f}" if h["prijs"] else "?"

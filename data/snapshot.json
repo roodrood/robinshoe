@@ -383,6 +383,338 @@
     "prijs": 355.0,
     "vanaf": null
   },
+  "https://eu.velasca.com|cuda-tdm": {
+    "prijs": 150.0,
+    "vanaf": 300.0
+  },
+  "https://eu.velasca.com|piugiatt-0805": {
+    "prijs": 204.0,
+    "vanaf": 340.0
+  },
+  "https://eu.velasca.com|ost-vss": {
+    "prijs": 192.0,
+    "vanaf": 320.0
+  },
+  "https://eu.velasca.com|bursin-be": {
+    "prijs": 66.0,
+    "vanaf": 110.0
+  },
+  "https://eu.velasca.com|esercent-bs": {
+    "prijs": 192.0,
+    "vanaf": 320.0
+  },
+  "https://eu.velasca.com|brugnon-tdms": {
+    "prijs": 222.0,
+    "vanaf": 370.0
+  },
+  "https://eu.velasca.com|piugiatt-0806": {
+    "prijs": 204.0,
+    "vanaf": 340.0
+  },
+  "https://eu.velasca.com|marzamemi-blcgcsl": {
+    "prijs": 126.0,
+    "vanaf": 210.0
+  },
+  "https://eu.velasca.com|bauscia-mla": {
+    "prijs": 204.0,
+    "vanaf": 340.0
+  },
+  "https://eu.velasca.com|fugnin-tdms": {
+    "prijs": 222.0,
+    "vanaf": 370.0
+  },
+  "https://eu.velasca.com|falconara-prblvc": {
+    "prijs": 108.0,
+    "vanaf": 180.0
+  },
+  "https://eu.velasca.com|scovinatt-bsm": {
+    "prijs": 180.0,
+    "vanaf": 300.0
+  },
+  "https://eu.velasca.com|pigottee-ma": {
+    "prijs": 180.0,
+    "vanaf": 300.0
+  },
+  "https://eu.velasca.com|prestinee-tdms": {
+    "prijs": 180.0,
+    "vanaf": 300.0
+  },
+  "https://eu.velasca.com|pigottee-tdma": {
+    "prijs": 180.0,
+    "vanaf": 300.0
+  },
+  "https://eu.velasca.com|spesie-bes": {
+    "prijs": 180.0,
+    "vanaf": 300.0
+  },
+  "https://eu.velasca.com|giubiana-ncpe": {
+    "prijs": 18.0,
+    "vanaf": 30.0
+  },
+  "https://eu.velasca.com|torgiano-blspo": {
+    "prijs": 270.0,
+    "vanaf": 450.0
+  },
+  "https://eu.velasca.com|castelrotto-bevc": {
+    "prijs": 336.0,
+    "vanaf": 560.0
+  },
+  "https://eu.velasca.com|alberona-plc": {
+    "prijs": 126.0,
+    "vanaf": 210.0
+  },
+  "https://eu.velasca.com|bova-fhazll": {
+    "prijs": 102.0,
+    "vanaf": 170.0
+  },
+  "https://eu.velasca.com|ton-mgn277": {
+    "prijs": 240.0,
+    "vanaf": 400.0
+  },
+  "https://eu.velasca.com|gradara-blico": {
+    "prijs": 126.0,
+    "vanaf": 210.0
+  },
+  "https://eu.velasca.com|toppo-blspo": {
+    "prijs": 336.0,
+    "vanaf": 560.0
+  },
+  "https://eu.velasca.com|toppo-ghpo": {
+    "prijs": 336.0,
+    "vanaf": 560.0
+  },
+  "https://eu.velasca.com|trombee-n": {
+    "prijs": 204.0,
+    "vanaf": 340.0
+  },
+  "https://eu.velasca.com|riomaggiore-gd": {
+    "prijs": 144.0,
+    "vanaf": 240.0
+  },
+  "https://eu.velasca.com|palinuro-blsl": {
+    "prijs": 270.0,
+    "vanaf": 450.0
+  },
+  "https://eu.velasca.com|ranatt-tdms": {
+    "prijs": 180.0,
+    "vanaf": 300.0
+  },
+  "https://eu.velasca.com|furmagiatt-n": {
+    "prijs": 140.0,
+    "vanaf": 280.0
+  },
+  "https://eu.velasca.com|furmagiatt-tdms": {
+    "prijs": 140.0,
+    "vanaf": 280.0
+  },
+  "https://eu.velasca.com|furmagiatt-bes": {
+    "prijs": 140.0,
+    "vanaf": 280.0
+  },
+  "https://eu.velasca.com|ciapparatt-bs": {
+    "prijs": 180.0,
+    "vanaf": 300.0
+  },
+  "https://eu.velasca.com|caramelat-tdms": {
+    "prijs": 140.0,
+    "vanaf": 280.0
+  },
+  "https://eu.velasca.com|fironatt-ts": {
+    "prijs": 180.0,
+    "vanaf": 300.0
+  },
+  "https://eu.velasca.com|ciapparatt-ts": {
+    "prijs": 180.0,
+    "vanaf": 300.0
+  },
+  "https://eu.velasca.com|ciapparatt-tdms": {
+    "prijs": 180.0,
+    "vanaf": 300.0
+  },
+  "https://eu.velasca.com|caramelat-vss": {
+    "prijs": 140.0,
+    "vanaf": 280.0
+  },
+  "https://eu.velasca.com|furmagiatt-bls": {
+    "prijs": 140.0,
+    "vanaf": 280.0
+  },
+  "https://eu.velasca.com|carloforte-avscl": {
+    "prijs": 360.0,
+    "vanaf": 600.0
+  },
+  "https://eu.velasca.com|miglionico-togcs": {
+    "prijs": 336.0,
+    "vanaf": 560.0
+  },
+  "https://eu.velasca.com|savoca-abt018": {
+    "prijs": 546.0,
+    "vanaf": 910.0
+  },
+  "https://eu.velasca.com|navettee-0734": {
+    "prijs": 192.0,
+    "vanaf": 320.0
+  },
+  "https://eu.velasca.com|robecchetto-id": {
+    "prijs": 126.0,
+    "vanaf": 210.0
+  },
+  "https://eu.velasca.com|locorotondo-blspo": {
+    "prijs": 192.0,
+    "vanaf": 320.0
+  },
+  "https://eu.velasca.com|fonteblanda-mgn290": {
+    "prijs": 126.0,
+    "vanaf": 210.0
+  },
+  "https://eu.velasca.com|fonteblanda-mgn289": {
+    "prijs": 126.0,
+    "vanaf": 210.0
+  },
+  "https://eu.velasca.com|nalles-mgn285": {
+    "prijs": 120.0,
+    "vanaf": 200.0
+  },
+  "https://eu.velasca.com|nalles-mgn284": {
+    "prijs": 120.0,
+    "vanaf": 200.0
+  },
+  "https://eu.velasca.com|nalles-mgn281": {
+    "prijs": 120.0,
+    "vanaf": 200.0
+  },
+  "https://eu.velasca.com|nalles-mgn280": {
+    "prijs": 120.0,
+    "vanaf": 200.0
+  },
+  "https://eu.velasca.com|pancole-csp253": {
+    "prijs": 360.0,
+    "vanaf": 600.0
+  },
+  "https://eu.velasca.com|pancole-csp251": {
+    "prijs": 360.0,
+    "vanaf": 600.0
+  },
+  "https://eu.velasca.com|triton-bs": {
+    "prijs": 185.0,
+    "vanaf": 370.0
+  },
+  "https://eu.velasca.com|corsaro-gtt": {
+    "prijs": 168.0,
+    "vanaf": 280.0
+  },
+  "https://eu.velasca.com|corsaro-bltt": {
+    "prijs": 168.0,
+    "vanaf": 280.0
+  },
+  "https://eu.velasca.com|esercent-ts": {
+    "prijs": 192.0,
+    "vanaf": 320.0
+  },
+  "https://eu.velasca.com|picafer-0808": {
+    "prijs": 246.0,
+    "vanaf": 410.0
+  },
+  "https://eu.velasca.com|posillipo-pnt152": {
+    "prijs": 126.0,
+    "vanaf": 210.0
+  },
+  "https://eu.velasca.com|lollove-csp179": {
+    "prijs": 360.0,
+    "vanaf": 600.0
+  },
+  "https://eu.velasca.com|lollove-csp176": {
+    "prijs": 360.0,
+    "vanaf": 600.0
+  },
+  "https://eu.velasca.com|besagnin-0719": {
+    "prijs": 222.0,
+    "vanaf": 370.0
+  },
+  "https://eu.velasca.com|roccascalegna-gdc": {
+    "prijs": 144.0,
+    "vanaf": 240.0
+  },
+  "https://eu.velasca.com|roccascalegna-idc": {
+    "prijs": 144.0,
+    "vanaf": 240.0
+  },
+  "https://eu.velasca.com|volpaia-gd": {
+    "prijs": 144.0,
+    "vanaf": 240.0
+  },
+  "https://eu.velasca.com|redriz-tdmli": {
+    "prijs": 204.0,
+    "vanaf": 340.0
+  },
+  "https://eu.velasca.com|triora-rbbxoc": {
+    "prijs": 96.0,
+    "vanaf": 160.0
+  },
+  "https://eu.velasca.com|baunei-vsl": {
+    "prijs": 336.0,
+    "vanaf": 560.0
+  },
+  "https://eu.velasca.com|barador-nm": {
+    "prijs": 234.0,
+    "vanaf": 390.0
+  },
+  "https://eu.velasca.com|castelrotto-vmvc": {
+    "prijs": 336.0,
+    "vanaf": 560.0
+  },
+  "https://eu.velasca.com|rodich-vmssc": {
+    "prijs": 180.0,
+    "vanaf": 300.0
+  },
+  "https://eu.velasca.com|capelee-blsc": {
+    "prijs": 168.0,
+    "vanaf": 280.0
+  },
+  "https://eu.velasca.com|capelee-vmmsc": {
+    "prijs": 168.0,
+    "vanaf": 280.0
+  },
+  "https://eu.velasca.com|paciott-b": {
+    "prijs": 168.0,
+    "vanaf": 280.0
+  },
+  "https://eu.velasca.com|lendenomm-ssi": {
+    "prijs": 108.0,
+    "vanaf": 180.0
+  },
+  "https://eu.velasca.com|patanot-gasc": {
+    "prijs": 132.0,
+    "vanaf": 220.0
+  },
+  "https://eu.velasca.com|oratino-blspo": {
+    "prijs": 312.0,
+    "vanaf": 520.0
+  },
+  "https://eu.velasca.com|oratino-topo": {
+    "prijs": 312.0,
+    "vanaf": 520.0
+  },
+  "https://eu.velasca.com|viggianello-blspo": {
+    "prijs": 312.0,
+    "vanaf": 520.0
+  },
+  "https://eu.velasca.com|viggianello-vpo": {
+    "prijs": 312.0,
+    "vanaf": 520.0
+  },
+  "https://eu.velasca.com|civita-blsljc": {
+    "prijs": 84.0,
+    "vanaf": 140.0
+  },
+  "https://eu.velasca.com|civita-pjc": {
+    "prijs": 84.0,
+    "vanaf": 140.0
+  },
+  "https://eu.velasca.com|bosa-bllmd": {
+    "prijs": 240.0,
+    "vanaf": 400.0
+  },
   "https://cdlp.com|6-unisex-mid-length-cotton-socks-clay": {
     "prijs": 54.0,
     "vanaf": 135.0
