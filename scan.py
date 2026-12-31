@@ -108,6 +108,7 @@ def run():
                     key = f"{base}|{hit['handle']}"
                     snapshot[key] = {"prijs": hit["prijs"], "vanaf": hit["vanaf_prijs"]}
                     hit["shop"] = base
+                    hit["url"] = f"{base}/products/{hit['handle']}" if hit.get("handle") else base
                     hit["was_cheaper_before"] = (
                         key in prev and prev[key].get("prijs") is not None
                         and hit["prijs"] is not None and hit["prijs"] < prev[key]["prijs"]
@@ -134,7 +135,7 @@ def run():
             tag = "PROMO" if h["in_promo"] else "info"
             print(f"  [{tag}] {e['merk']} — {h['product']} — "
                   f"{h['prijs']}{' (was '+str(h['vanaf_prijs'])+')' if h['in_promo'] else ''} "
-                  f"maat:{','.join(h['maat_beschikbaar']) or '?'}")
+                  f"maat:{','.join(h['maat_beschikbaar']) or '?'}  {h['url']}")
     return results
 
 
@@ -154,8 +155,8 @@ def write_report(results, watchlist):
             prijs = f"€{h['prijs']:.0f}" if h["prijs"] else "?"
             was = f' <s style="color:#999">€{h["vanaf_prijs"]:.0f}</s>' if h["in_promo"] and h["vanaf_prijs"] else ""
             maat = ", ".join(h["maat_beschikbaar"]) or "maat onzeker — checken"
-            hit_html += (f'<div class="hit">{badge} <b>{h["product"]}</b>{was} — <b>{prijs}</b>'
-                         f'<br><span class="s">maat: {maat} · <a href="{h["shop"]}">{h["shop"].replace("https://","")}</a></span></div>')
+            hit_html += (f'<div class="hit">{badge} <a href="{h["url"]}"><b>{h["product"]}</b></a>{was} — <b>{prijs}</b>'
+                         f'<br><span class="s">maat: {maat} · {h["shop"].replace("https://","")}</span></div>')
         man = ""
         if e["manueel"]:
             links = " · ".join(f'<a href="{u}">{shops.base_of(u).replace("https://","")}</a>' for u in e["manueel"])
